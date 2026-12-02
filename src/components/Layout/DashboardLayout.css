@@ -646,6 +646,11 @@
     visibility: visible;
   }
 
+  .sidebar {
+    overscroll-behavior: contain;
+    -webkit-overflow-scrolling: touch;
+  }
+
   .menu-toggle-btn {
     display: flex;
   }

@@ -46,6 +46,19 @@ function DashboardLayout({ children }) {
     localStorage.setItem("tema-rede-biometrica", tema);
   }, [tema]);
 
+  // Bloqueia a rolagem da página enquanto o menu móvel estiver aberto.
+  useEffect(() => {
+    if (menuAberto) {
+      document.body.style.overflow = "hidden";
+    } else {
+      document.body.style.overflow = "";
+    }
+
+    return () => {
+      document.body.style.overflow = "";
+    };
+  }, [menuAberto]);
+
   useEffect(() => {
     let urlFoto;
     let cancelado = false;
