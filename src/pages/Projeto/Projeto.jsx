@@ -58,7 +58,7 @@ const categorias = [
             { nome: "Protótipo do Dashboard", arquivo: "prototipo-sem-correspondencia-reconhecimento.png" },
             { nome: "Protótipo do Dashboard", arquivo: "prototipo-com-correspondencia-reconhecimento.png" },
 
-            { nome: "Protótipo do Dashboard", arquivo: "prototipo-coverage-png" },
+            { nome: "Protótipo do Dashboard", arquivo: "prototipo-coverage.png" },
         ],
     },
 ];
@@ -84,7 +84,7 @@ function Projeto() {
                         {categoria.imagens.map((imagem) => (
                             <article className="projeto-card" key={imagem.arquivo}>
                                 <img
-                                    src={`/${categoria.pasta}/${imagem.arquivo}`}
+                                    src={`/diagramas/${categoria.pasta}/${imagem.arquivo}`}
                                     alt={imagem.nome}
                                     loading="lazy"
                                 />
