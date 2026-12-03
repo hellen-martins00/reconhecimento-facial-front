@@ -4,13 +4,18 @@
 ======================================== */
 
 .pagina-projeto {
-    --projeto-card: #0b1726;
-    --projeto-card-hover: #102238;
+    /* Superfícies */
+    --projeto-card: #0d1929;
+    --projeto-card-hover: #12243a;
     --projeto-border: #1c3047;
-    --projeto-text: #e2e8f0;
-    --projeto-muted: #8193a8;
-    --projeto-accent: #22d3ee;
-    --projeto-image-bg: #080f1b;
+    --projeto-image-bg: #080f1a;
+
+    /* Textos */
+    --projeto-text: #dce6f2;
+    --projeto-muted: #8295ab;
+
+    /* Destaques */
+    --projeto-accent: #20c9df;
 
     width: 100%;
     max-width: 1200px;
@@ -18,6 +23,32 @@
     padding: 28px 24px 48px;
     box-sizing: border-box;
     color: var(--projeto-text);
+}
+
+/* Título principal: Conheça o Projeto */
+.projeto-header h1 {
+    color: #f1f5f9;
+}
+
+/* Títulos das seções */
+.projeto-secao-header h2 {
+    color: #e2eaf4;
+}
+
+/* Descrições */
+.projeto-header p,
+.projeto-secao-header p {
+    color: #8295ab;
+}
+
+/* Identificação da Rede Biométrica */
+.projeto-overline {
+    color: #20c9df;
+}
+
+/* Títulos dos cards */
+.projeto-card-info h3 {
+    color: #dce6f2;
 }
 
 /* ========================================
