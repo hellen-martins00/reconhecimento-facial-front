@@ -29,6 +29,9 @@ function App() {
         {/* LOGIN */}
         <Route path="/login" element={<Login />} />
 
+        {/* APRESENTAÇÃO PÚBLICA DO PROJETO */}
+        <Route path="/projeto" element={<Projeto />} />
+
         {/* DASHBOARD */}
         <Route
           path="/dashboard"

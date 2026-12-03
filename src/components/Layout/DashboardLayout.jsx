@@ -8,6 +8,7 @@ import {
   ShieldCheck,
   ScanFace,
   MapPin,
+  Images,
   LogOut,
   Menu,
   X,
@@ -166,6 +167,12 @@ function DashboardLayout({ children }) {
       path: "/reconhecimento",
       icon: ScanFace,
       active: location.pathname.startsWith("/reconhecimento"),
+    },
+    {
+      label: "Conheça o Projeto",
+      path: "/projeto",
+      icon: Images,
+      active: location.pathname.startsWith("/projeto"),
     },
   ];
 
