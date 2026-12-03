@@ -30,32 +30,35 @@ const categorias = [
         ],
     },
     {
-        titulo: "Protótipos",
-        descricao: "Representações das interfaces planejadas para o sistema.",
+        titulo: "Interfaces Implementadas",
+        descricao: "Telas efetivamente desenvolvidas na aplicação.",
         pasta: "prototipos",
         imagens: [
             { nome: "Protótipo de Login", arquivo: "prototipo-login.png" },
             { nome: "Protótipo do Dashboard", arquivo: "prototipo-dashboard.png" },
-        ],
-    },
-    {
-        titulo: "Interfaces Implementadas",
-        descricao: "Telas efetivamente desenvolvidas na aplicação.",
-        pasta: "interfaces",
-        imagens: [
-            { nome: "Tela de Login", arquivo: "tela-login.png" },
-            { nome: "Dashboard", arquivo: "tela-dashboard.png" },
-        ],
-    },
-    {
-        titulo: "Desenvolvimento",
-        descricao: "Registros visuais das funcionalidades implementadas.",
-        pasta: "desenvolvimento",
-        imagens: [
-            {
-                nome: "Reconhecimento Facial",
-                arquivo: "reconhecimento-facial.png",
-            },
+            { nome: "Protótipo do Dashboard", arquivo: "prototipo-consulta-pessoas.png" },
+            { nome: "Protótipo do Dashboard", arquivo: "prototipo-menu-acoes.png" },
+            { nome: "Protótipo do Dashboard", arquivo: "prototipo-visualizacao-pessoa.png" },
+            { nome: "Protótipo do Dashboard", arquivo: "prototipo-visualizar-fotos.png" },
+            { nome: "Protótipo do Dashboard", arquivo: "prototipo-visualizar-desaparecimento.png" },
+            { nome: "Protótipo do Dashboard", arquivo: "prototipo-editar-pessoa.png" },
+            { nome: "Protótipo do Dashboard", arquivo: "prototipo-excluir-pessoa.png" },
+            { nome: "Protótipo do Dashboard", arquivo: "prototipo-localizar-pessoa.png" },
+            { nome: "Protótipo do Dashboard", arquivo: "prototipo-localizacao-mapa.png" },
+            { nome: "Protótipo do Dashboard", arquivo: "prototipo-localizacao-historico.png" },
+
+            { nome: "Protótipo do Dashboard", arquivo: "prototipo-consulta-agentes.png" },
+            { nome: "Protótipo do Dashboard", arquivo: "prototipo-menu-acoes-agentes.png" },
+            { nome: "Protótipo do Dashboard", arquivo: "prototipo-visualizacao-agente.png" },
+            { nome: "Protótipo do Dashboard", arquivo: "prototipo-editar-agente.png" },
+            { nome: "Protótipo do Dashboard", arquivo: "prototipo-excluir-agente.png" },
+
+            { nome: "Protótipo do Dashboard", arquivo: "prototipo-reconhecimento-facial.png" },
+            { nome: "Protótipo do Dashboard", arquivo: "prototipo-imagem-reconhecimento.png" },
+            { nome: "Protótipo do Dashboard", arquivo: "prototipo-sem-correspondencia-reconhecimento.png" },
+            { nome: "Protótipo do Dashboard", arquivo: "prototipo-com-correspondencia-reconhecimento.png" },
+
+            { nome: "Protótipo do Dashboard", arquivo: "prototipo-coverage-png" },
         ],
     },
 ];
