@@ -1,5 +1,3 @@
-import Projeto from "./pages/Projeto/Projeto";
-
 import "./Projeto.css";
 
 const categorias = [
