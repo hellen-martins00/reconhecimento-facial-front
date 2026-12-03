@@ -11,12 +11,13 @@
     --projeto-image-bg: #080f1a;
 
     /* Textos */
-    --projeto-text: #dce6f2;
-    --projeto-muted: #8295ab;
+    --projeto-text: #e2eaf4;
+    --projeto-muted: #a0b1c5;
 
     /* Destaques */
     --projeto-accent: #20c9df;
 
+    position: relative;
     width: 100%;
     max-width: 1200px;
     margin: 0 auto;
@@ -25,30 +26,23 @@
     color: var(--projeto-text);
 }
 
-/* Título principal: Conheça o Projeto */
-.projeto-header h1 {
-    color: #f1f5f9;
+/* ========================================
+   CORES DOS TEXTOS
+======================================== */
+
+.projeto-header h1,
+.projeto-secao-header h2,
+.projeto-card-info h3 {
+    color: var(--projeto-text);
 }
 
-/* Títulos das seções */
-.projeto-secao-header h2 {
-    color: #e2eaf4;
-}
-
-/* Descrições */
 .projeto-header p,
 .projeto-secao-header p {
-    color: #8295ab;
+    color: var(--projeto-muted);
 }
 
-/* Identificação da Rede Biométrica */
 .projeto-overline {
-    color: #20c9df;
-}
-
-/* Títulos dos cards */
-.projeto-card-info h3 {
-    color: #dce6f2;
+    color: var(--projeto-accent);
 }
 
 /* ========================================
@@ -64,7 +58,6 @@
 .projeto-overline {
     display: inline-block;
     margin-bottom: 12px;
-    color: var(--projeto-accent);
     font-size: 10px;
     font-weight: 750;
     letter-spacing: 2px;
@@ -80,7 +73,6 @@
 .projeto-header p {
     max-width: 700px;
     margin: 0 auto;
-    color: var(--projeto-muted);
     font-size: 14px;
     line-height: 1.8;
 }
@@ -110,7 +102,6 @@
 
 .projeto-secao-header p {
     margin: 0;
-    color: var(--projeto-muted);
     font-size: 12px;
     line-height: 1.7;
 }
@@ -136,6 +127,10 @@
     gap: 18px;
 }
 
+/* ========================================
+   CARDS
+======================================== */
+
 .projeto-card {
     min-width: 0;
     overflow: hidden;
@@ -146,25 +141,32 @@
     transition:
         transform 0.2s ease,
         border-color 0.2s ease,
+        background 0.2s ease,
         box-shadow 0.2s ease;
 }
 
 .projeto-card:hover {
     transform: translateY(-3px);
     border-color: var(--projeto-accent);
+    background: var(--projeto-card-hover);
     box-shadow: 0 8px 22px rgba(0, 0, 0, 0.25);
 }
+
+/* ========================================
+   IMAGENS
+======================================== */
 
 .projeto-imagem {
     display: flex;
     align-items: center;
     justify-content: center;
+
     width: 100%;
     height: 220px;
     padding: 12px;
     box-sizing: border-box;
-    overflow: hidden;
 
+    overflow: hidden;
     background: var(--projeto-image-bg);
     border-bottom: 1px solid var(--projeto-border);
 }
@@ -197,7 +199,6 @@
 
 .projeto-card-info h3 {
     margin: 0;
-    color: var(--projeto-text);
     font-size: 12px;
     font-weight: 650;
     line-height: 1.5;
@@ -208,16 +209,24 @@
 ======================================== */
 
 .dashboard-layout[data-theme="light"] .pagina-projeto {
+    /* Superfícies */
     --projeto-card: #ffffff;
     --projeto-card-hover: #f1f5f9;
     --projeto-border: #cbd5e1;
-    --projeto-text: #0f172a;
-    --projeto-muted: #475569;
-    --projeto-accent: #0891b2;
     --projeto-image-bg: #e9eef5;
+
+    /* Textos */
+    --projeto-text: #172033;
+    --projeto-muted: #52647a;
+
+    /* Destaques */
+    --projeto-accent: #0891b2;
 }
 
-/* Evita que o conteúdo fique por baixo do cabeçalho */
+/* ========================================
+   ESTRUTURA DO CONTEÚDO
+======================================== */
+
 .dashboard-layout-content {
     min-width: 0;
     min-height: 0;
@@ -226,15 +235,6 @@
 .dashboard-page-content {
     min-width: 0;
     padding-top: 0;
-}
-
-.pagina-projeto {
-    position: relative;
-    width: 100%;
-    max-width: 1200px;
-    margin: 0 auto;
-    padding: 28px 24px 48px;
-    box-sizing: border-box;
 }
 
 /* ========================================
@@ -272,6 +272,7 @@
 
     .projeto-header p {
         font-size: 12px;
+        line-height: 1.7;
     }
 
     .projeto-secao {
@@ -292,6 +293,11 @@
         font-size: 11px;
     }
 
+    .projeto-contador {
+        padding: 6px 8px;
+        font-size: 9px;
+    }
+
     .projeto-galeria {
         grid-template-columns: repeat(2, minmax(0, 1fr));
         gap: 10px;
@@ -300,6 +306,10 @@
     .projeto-imagem {
         height: 145px;
         padding: 7px;
+    }
+
+    .projeto-card {
+        border-radius: 9px;
     }
 
     .projeto-card-info {
