@@ -81,7 +81,7 @@ function Projeto() {
                         {categoria.imagens.map((imagem) => (
                             <article className="projeto-card" key={imagem.arquivo}>
                                 <img
-                                    src={`/imagens-projeto/${categoria.pasta}/${imagem.arquivo}`}
+                                    src={`/${categoria.pasta}/${imagem.arquivo}`}
                                     alt={imagem.nome}
                                     loading="lazy"
                                 />
