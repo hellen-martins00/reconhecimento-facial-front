@@ -22,6 +22,8 @@ import EditarAgente from "./pages/Agentes/Editar/EditarAgente";
 
 import Localizacoes from "./pages/Localizacoes/Localizacoes";
 
+import Projeto from "./pages/Projeto/Projeto";
+
 function App() {
   return (
     <BrowserRouter>
