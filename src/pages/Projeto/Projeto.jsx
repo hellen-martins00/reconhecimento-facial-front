@@ -14,14 +14,10 @@ const categorias = [
                 nome: "Diagrama de Classe",
                 arquivo: "diagrama-classe.png",
             },
-            
+
             {
                 nome: "Diagrama de Casos de Uso",
                 arquivo: "diagrama-casos-uso.png",
-            },
-            {
-                nome: "Arquitetura do Sistema",
-                arquivo: "arquitetura-sistema.png",
             },
             {
                 nome: "Modelo Entidade-Relacionamento",
@@ -84,7 +80,10 @@ function Projeto() {
                         {categoria.imagens.map((imagem) => (
                             <article className="projeto-card" key={imagem.arquivo}>
                                 <img
-                                    src={`/diagramas/${categoria.pasta}/${imagem.arquivo}`}
+                                    src={`/${categoria.pasta === "diagramas"
+                                        ? "diagramas"
+                                        : `diagramas/${categoria.pasta}`
+                                        }/${imagem.arquivo}`}
                                     alt={imagem.nome}
                                     loading="lazy"
                                 />
