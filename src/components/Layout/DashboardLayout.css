@@ -714,6 +714,12 @@
   .dashboard-footer {
     padding: 14px 18px;
   }
+
+  /* Reposiciona o botão de fechar dentro do menu lateral */
+  .menu-toggle-btn[aria-expanded="true"] {
+    left: calc(var(--layout-sidebar-width) - 56px);
+    z-index: 1301;
+  }
 }
 
 /* ========================================
@@ -754,6 +760,10 @@
     flex-direction: column;
     gap: 5px;
     padding: 12px;
+  }
+
+  .menu-toggle-btn[aria-expanded="true"] {
+    left: calc(min(85vw, 280px) - 56px);
   }
 }
 
