@@ -28,7 +28,7 @@ const categorias = [
     },
     {
         titulo: "Interfaces Implementadas",
-        descricao: "Telas efetivamente desenvolvidas na aplicação.",
+        descricao: "Telas desenvolvidas na aplicação.",
         pasta: "prototipos",
         imagens: [
             { nome: "Login", arquivo: "prototipo-login.png" },
