@@ -673,7 +673,15 @@
   }
 
   .dashboard-topbar {
+    display: flex;
+    flex-shrink: 0;
+    align-items: center;
+    justify-content: space-between;
+
+    width: 100%;
     min-height: 74px;
+    box-sizing: border-box;
+
     padding: 13px 18px 13px 69px;
   }
 
