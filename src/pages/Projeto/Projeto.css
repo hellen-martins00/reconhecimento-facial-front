@@ -1,72 +1,312 @@
+
+/* ========================================
+   PÁGINA DO PROJETO
+======================================== */
+
 .pagina-projeto {
-  width: 100%;
-  max-width: 1200px;
-  margin: 0 auto;
-  padding: 32px 24px;
+    --projeto-card: #101f32;
+    --projeto-card-hover: #14263b;
+    --projeto-border: #20334a;
+    --projeto-text: #edf5ff;
+    --projeto-muted: #8fa6bf;
+    --projeto-accent: #39d9ef;
+    --projeto-image-bg: #0b1726;
+
+    width: 100%;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 18px 8px 40px;
+    box-sizing: border-box;
+    color: var(--projeto-text);
 }
 
+/* ========================================
+   CABEÇALHO
+======================================== */
+
 .projeto-header {
-  text-align: center;
-  margin-bottom: 48px;
+    text-align: center;
+    max-width: 780px;
+    margin: 0 auto 55px;
+}
+
+.projeto-overline {
+    display: inline-block;
+    margin-bottom: 12px;
+    color: var(--projeto-accent);
+    font-size: 10px;
+    font-weight: 750;
+    letter-spacing: 2px;
 }
 
 .projeto-header h1 {
-  font-size: 30px;
-  margin-bottom: 12px;
+    margin: 0 0 14px;
+    font-size: clamp(25px, 3vw, 34px);
+    font-weight: 750;
+    letter-spacing: -1px;
 }
 
 .projeto-header p {
-  color: #64748b;
-  line-height: 1.6;
+    max-width: 700px;
+    margin: 0 auto;
+    color: var(--projeto-muted);
+    font-size: 14px;
+    line-height: 1.8;
 }
+
+/* ========================================
+   SEÇÕES
+======================================== */
 
 .projeto-secao {
-  margin-bottom: 48px;
+    margin-bottom: 48px;
 }
 
-.projeto-secao h2 {
-  font-size: 22px;
-  margin-bottom: 8px;
+.projeto-secao-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 16px;
+    margin-bottom: 22px;
 }
 
-.projeto-secao > p {
-  color: #64748b;
-  margin-bottom: 20px;
+.projeto-secao-header h2 {
+    margin: 0 0 7px;
+    font-size: 20px;
+    font-weight: 700;
+    letter-spacing: -0.4px;
 }
+
+.projeto-secao-header p {
+    margin: 0;
+    color: var(--projeto-muted);
+    font-size: 12px;
+    line-height: 1.7;
+}
+
+.projeto-contador {
+    flex-shrink: 0;
+    padding: 7px 11px;
+    border: 1px solid var(--projeto-border);
+    border-radius: 20px;
+    background: var(--projeto-card);
+    color: var(--projeto-muted);
+    font-size: 10px;
+    font-weight: 600;
+}
+
+/* ========================================
+   GALERIA
+======================================== */
 
 .projeto-galeria {
-  display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
-  gap: 20px;
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 18px;
 }
+
+/* ========================================
+   CARDS
+======================================== */
 
 .projeto-card {
-  border: 1px solid #e2e8f0;
-  border-radius: 12px;
-  overflow: hidden;
-  background: white;
+    min-width: 0;
+    overflow: hidden;
+    border: 1px solid var(--projeto-border);
+    border-radius: 12px;
+    background: var(--projeto-card);
+
+    transition:
+        transform 0.2s ease,
+        border-color 0.2s ease,
+        background 0.2s ease,
+        box-shadow 0.2s ease;
 }
 
-.projeto-card img {
-  width: 100%;
-  height: 210px;
-  object-fit: contain;
-  background: #f8fafc;
-  padding: 10px;
+.projeto-card:hover {
+    transform: translateY(-4px);
+    border-color: rgba(57, 217, 239, 0.45);
+    background: var(--projeto-card-hover);
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.16);
 }
 
-.projeto-card h3 {
-  font-size: 15px;
-  padding: 14px;
-  margin: 0;
+/* ========================================
+   IMAGENS
+======================================== */
+
+.projeto-imagem {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    width: 100%;
+    height: 220px;
+    padding: 12px;
+    box-sizing: border-box;
+
+    overflow: hidden;
+    background: var(--projeto-image-bg);
+    border-bottom: 1px solid var(--projeto-border);
 }
+
+.projeto-imagem img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    object-position: center;
+
+    transition: transform 0.3s ease;
+}
+
+.projeto-card:hover .projeto-imagem img {
+    transform: scale(1.035);
+}
+
+/* ========================================
+   INFORMAÇÕES DOS CARDS
+======================================== */
+
+.projeto-card-info {
+    min-height: 52px;
+    display: flex;
+    align-items: center;
+    padding: 12px 14px;
+    box-sizing: border-box;
+}
+
+.projeto-card-info h3 {
+    margin: 0;
+    color: var(--projeto-text);
+    font-size: 12px;
+    font-weight: 650;
+    line-height: 1.5;
+}
+
+/* ========================================
+   MODO CLARO
+======================================== */
+
+.dashboard-layout[data-theme="light"] .pagina-projeto {
+    --projeto-card: #ffffff;
+    --projeto-card-hover: #f8fafc;
+    --projeto-border: #dbe4ef;
+    --projeto-text: #172033;
+    --projeto-muted: #64748b;
+    --projeto-accent: #0891b2;
+    --projeto-image-bg: #f3f6fb;
+}
+
+/* ========================================
+   TABLETS
+======================================== */
+
+@media (max-width: 900px) {
+    .projeto-galeria {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 15px;
+    }
+
+    .projeto-imagem {
+        height: 210px;
+    }
+}
+
+/* ========================================
+   CELULARES
+======================================== */
 
 @media (max-width: 600px) {
-  .pagina-projeto {
-    padding: 24px 16px;
-  }
+    .pagina-projeto {
+        padding: 10px 0 28px;
+    }
 
-  .projeto-header h1 {
-    font-size: 24px;
-  }
+    .projeto-header {
+        margin-bottom: 38px;
+        padding: 0 8px;
+    }
+
+    .projeto-header h1 {
+        font-size: 25px;
+    }
+
+    .projeto-header p {
+        font-size: 12px;
+        line-height: 1.7;
+    }
+
+    .projeto-secao {
+        margin-bottom: 36px;
+    }
+
+    .projeto-secao-header {
+        align-items: flex-start;
+        margin-bottom: 16px;
+        gap: 8px;
+    }
+
+    .projeto-secao-header h2 {
+        font-size: 17px;
+    }
+
+    .projeto-secao-header p {
+        font-size: 11px;
+    }
+
+    .projeto-contador {
+        padding: 6px 8px;
+        font-size: 9px;
+    }
+
+    .projeto-galeria {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 10px;
+    }
+
+    .projeto-imagem {
+        height: 155px;
+        padding: 7px;
+    }
+
+    .projeto-card {
+        border-radius: 9px;
+    }
+
+    .projeto-card-info {
+        min-height: 52px;
+        padding: 9px;
+    }
+
+    .projeto-card-info h3 {
+        font-size: 10px;
+    }
+}
+
+/* ========================================
+   CELULARES MUITO PEQUENOS
+======================================== */
+
+@media (max-width: 360px) {
+    .projeto-galeria {
+        grid-template-columns: 1fr;
+    }
+
+    .projeto-imagem {
+        height: 200px;
+    }
+}
+
+/* ========================================
+   ACESSIBILIDADE
+======================================== */
+
+@media (prefers-reduced-motion: reduce) {
+    .projeto-card,
+    .projeto-imagem img {
+        transition: none;
+    }
+
+    .projeto-card:hover {
+        transform: none;
+    }
 }
